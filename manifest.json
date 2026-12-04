@@ -1,6 +1,6 @@
 {
-  "version": "3.2.0",
-  "package": "packages/3.2.0.zip.b64",
-  "sha256": "6018ac70914764625597c62398f805cb46b0cdb9813cf4f44a30e97e3ef9c102",
-  "notes": "V3.2.0 - Adaptacion por vehiculo durante la sesion: aprende en curvas estables (+20%/-15%); refuerzo del centro con margen reservado; curva de ganancia a baja velocidad mas suave; supresion de oscilaciones repetidas; saturacion sostenida; pausa de aprendizaje ante impactos; ganancia y limite efectivos; telemetria corregida y ampliada; version visible y boton Novedades. Conserva los ajustes y el mod LED. Restablecer carga nuevos valores por defecto. Validado con senales sinteticas, pendiente de prueba en BeamNG y G27 fisico."
+  "version": "3.2.1",
+  "package": "packages/3.2.1.zip.b64",
+  "sha256": "ba62e3ee30560986346cc09bea6a0f99528c01691032ac4ddd03e6f0dcdf4ff4",
+  "notes": "V3.2.1: FFB y AutoRPM residen junto al reloj. Abrir muestra ventana; minimizar o X oculta; Salir cierra. Lanzador grafico local sin consola de PowerShell y accesos de inicio actualizados. Reiniciar Windows tras actualizar para aplicar ambos. Algoritmo FFB y LED sin cambios. Migracion AutoRPM V2 con copia de seguridad; validacion real en Windows pendiente."
 }
