@@ -1,6 +1,7 @@
 {
-  "version": "3.2.1",
-  "package": "packages/3.2.1.zip.b64",
-  "sha256": "ba62e3ee30560986346cc09bea6a0f99528c01691032ac4ddd03e6f0dcdf4ff4",
-  "notes": "V3.2.1: FFB y AutoRPM residen junto al reloj. Abrir muestra ventana; minimizar o X oculta; Salir cierra. Lanzador grafico local sin consola de PowerShell y accesos de inicio actualizados. Reiniciar Windows tras actualizar para aplicar ambos. Algoritmo FFB y LED sin cambios. Migracion AutoRPM V2 con copia de seguridad; validacion real en Windows pendiente."
+  "version": "4.0.1",
+  "protocol": 4,
+  "package": "packages/4.0.1.zip.b64",
+  "sha256": "229dd02bf80e1ef99e797e174be7a40aab33fc15fd50f2d067c6b8b59e7096f8",
+  "notes": "FFB V4.0.1: direccion por configuracion, aprendizaje por velocidad y bandeja. Migra el lanzador anterior y actualiza AutoRPM si ya esta instalado. Reinicia Windows para cargar la nueva bandeja de AutoRPM."
 }
