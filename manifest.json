@@ -1,6 +1,6 @@
 {
-  "version": "3.1.0",
-  "package": "packages/3.1.0.zip.b64",
-  "sha256": "03a3e9e657f4ae60f16678646eebf129c7ec111542cd3f6ef5a116c9486fb467",
-  "notes": "V3.1.0: prueba del canal de actualizacion automatica. Interfaz y FFB identicos a V3.0.0. Comprueba version.txt y actualizaciones.log."
+  "version": "3.2.0",
+  "package": "packages/3.2.0.zip.b64",
+  "sha256": "6018ac70914764625597c62398f805cb46b0cdb9813cf4f44a30e97e3ef9c102",
+  "notes": "V3.2.0 - Adaptacion por vehiculo durante la sesion: aprende en curvas estables (+20%/-15%); refuerzo del centro con margen reservado; curva de ganancia a baja velocidad mas suave; supresion de oscilaciones repetidas; saturacion sostenida; pausa de aprendizaje ante impactos; ganancia y limite efectivos; telemetria corregida y ampliada; version visible y boton Novedades. Conserva los ajustes y el mod LED. Restablecer carga nuevos valores por defecto. Validado con senales sinteticas, pendiente de prueba en BeamNG y G27 fisico."
 }
