@@ -1,0 +1,6 @@
+{
+  "version": "3.0.0",
+  "package": "packages/3.0.0.zip.b64",
+  "sha256": "03a3e9e657f4ae60f16678646eebf129c7ec111542cd3f6ef5a116c9486fb467",
+  "notes": "V3.0.0: actualizador al arranque; FFB de V2 sin cambios."
+}
