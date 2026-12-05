@@ -1,7 +1,7 @@
 {
-  "version": "4.2.3",
+  "version": "4.2.4",
   "protocol": 4,
-  "package": "packages/4.2.3.zip.b64",
-  "sha256": "b1525519ef9c92805796fe621764bf3b395b2c1fece49cb08df7d90920e78340",
-  "notes": "G27 4.2.3. Prueba LED fisica de izquierda a derecha desde el icono. Si FanaLEDs esta abierto, se muestra el conflicto y se evitan escrituras simultaneas. Los LED RPM se llenan progresivamente desde el extremo izquierdo al derecho del G27. Usa como referencia ajustes de coches ya reconocidos cuando coinciden las piezas y parametros de direccion. Conserva el aprendizaje de cada configuracion por separado. FFB, LED de RPM y revision de mods en una aplicacion con icono de volante. El inicio independiente de AutoRPM se migra con copia de seguridad. En BeamNG, abre Aplicaciones de interfaz y agrega Direccion G27 una vez. Selecciona asistencia manual, hidraulica o electrica en el panel. Puedes fijar y reanudar el aprendizaje. Incluye dureza al apagar la asistencia, avisos y auditoria de mods. El reparador aplica correcciones de entrada de direccion reconocidas con BeamNG cerrado y conserva el ZIP original en revision-mods\\originales."
+  "package": "packages/4.2.4.zip.b64",
+  "sha256": "eddfebf83880b12422e0b71d9e7111817be8ebfd05421d1dcb389d0059f826b4",
+  "notes": "G27 4.2.4. Corrige el guardado en Windows y anade el boton Probar LED izquierda a derecha en la ventana principal. Prueba LED fisica de izquierda a derecha desde el icono. Si FanaLEDs esta abierto, se muestra el conflicto y se evitan escrituras simultaneas. Los LED RPM se llenan progresivamente desde el extremo izquierdo al derecho del G27. Usa como referencia ajustes de coches ya reconocidos cuando coinciden las piezas y parametros de direccion. Conserva el aprendizaje de cada configuracion por separado. FFB, LED de RPM y revision de mods en una aplicacion con icono de volante. El inicio independiente de AutoRPM se migra con copia de seguridad. En BeamNG, abre Aplicaciones de interfaz y agrega Direccion G27 una vez. Selecciona asistencia manual, hidraulica o electrica en el panel. Puedes fijar y reanudar el aprendizaje. Incluye dureza al apagar la asistencia, avisos y auditoria de mods. El reparador aplica correcciones de entrada de direccion reconocidas con BeamNG cerrado y conserva el ZIP original en revision-mods\\originales."
 }
