@@ -1,7 +1,7 @@
 {
-  "version": "4.0.1",
+  "version": "4.1.0",
   "protocol": 4,
-  "package": "packages/4.0.1.zip.b64",
-  "sha256": "229dd02bf80e1ef99e797e174be7a40aab33fc15fd50f2d067c6b8b59e7096f8",
-  "notes": "FFB V4.0.1: direccion por configuracion, aprendizaje por velocidad y bandeja. Migra el lanzador anterior y actualiza AutoRPM si ya esta instalado. Reinicia Windows para cargar la nueva bandeja de AutoRPM."
+  "package": "packages/4.1.0.zip.b64",
+  "sha256": "c22077595a45e28c53055885e0d2372c823090b3dee164ae422ce910b7ae2da7",
+  "notes": "FFB 4.1.0. En BeamNG, abre Aplicaciones de interfaz y agrega Direccion G27 una vez. Selecciona asistencia manual, hidraulica o electrica en el panel. Puedes fijar y reanudar el aprendizaje. Incluye dureza al apagar la asistencia, avisos y auditoria de mods. El reparador aplica correcciones de entrada de direccion reconocidas con BeamNG cerrado y conserva el ZIP original en revision-mods\\originales."
 }
