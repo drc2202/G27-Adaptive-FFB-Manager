@@ -1,7 +1,7 @@
 {
-  "version": "4.2.7",
+  "version": "4.2.8",
   "protocol": 4,
-  "package": "packages/4.2.7.zip.b64",
-  "sha256": "f17c7c4019f378a0851c0399c7138f319c1076a9d9ed7cd89b2b1862ca3ea0d4",
-  "notes": "G27 4.2.7. Deteccion automatica de asistencia mediante JBeam, controlador activo y direccion directa sin controladores auxiliares. Las declaraciones ambiguas conservan el selector manual. Recupera el orden de RPM de verde a rojo, desde las parejas exteriores al centro. La prueba identifica las cinco parejas de LED del G27. Se mantienen FFB, perfiles y revision de mods."
+  "package": "packages/4.2.8.zip.b64",
+  "sha256": "721ef6cdebe448544a6aefe7259fd000a6be07362a6eb2ef0e9884a0b0ed9a5d",
+  "notes": "G27 4.2.8. Corrige el reconocimiento de controladores declarados por nombre, revisa los activos y permite consultar el diagnostico en Direccion G27. Deteccion automatica de asistencia mediante JBeam, controlador activo y direccion directa sin controladores auxiliares. Las declaraciones ambiguas conservan el selector manual. Recupera el orden de RPM de verde a rojo, desde las parejas exteriores al centro. La prueba identifica las cinco parejas de LED del G27. Se mantienen FFB, perfiles y revision de mods."
 }
