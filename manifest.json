@@ -1,7 +1,7 @@
 {
-  "version": "4.2.1",
+  "version": "4.2.2",
   "protocol": 4,
-  "package": "packages/4.2.1.zip.b64",
-  "sha256": "21aa7c41e1475388db467356550b42feefed3a3cfa392b0d7184ef8406448f86",
-  "notes": "G27 4.2.1. Usa como referencia ajustes de coches ya reconocidos cuando coinciden las piezas y parametros de direccion. Conserva el aprendizaje de cada configuracion por separado. FFB, LED de RPM y revision de mods en una aplicacion con icono de volante. El inicio independiente de AutoRPM se migra con copia de seguridad. En BeamNG, abre Aplicaciones de interfaz y agrega Direccion G27 una vez. Selecciona asistencia manual, hidraulica o electrica en el panel. Puedes fijar y reanudar el aprendizaje. Incluye dureza al apagar la asistencia, avisos y auditoria de mods. El reparador aplica correcciones de entrada de direccion reconocidas con BeamNG cerrado y conserva el ZIP original en revision-mods\\originales."
+  "package": "packages/4.2.2.zip.b64",
+  "sha256": "5e096063e0bd3f057df21fd7cd0b34308324bd617c7bb2653d0943e3b067631c",
+  "notes": "G27 4.2.2. Los LED RPM se llenan progresivamente desde el extremo izquierdo al derecho del G27. Usa como referencia ajustes de coches ya reconocidos cuando coinciden las piezas y parametros de direccion. Conserva el aprendizaje de cada configuracion por separado. FFB, LED de RPM y revision de mods en una aplicacion con icono de volante. El inicio independiente de AutoRPM se migra con copia de seguridad. En BeamNG, abre Aplicaciones de interfaz y agrega Direccion G27 una vez. Selecciona asistencia manual, hidraulica o electrica en el panel. Puedes fijar y reanudar el aprendizaje. Incluye dureza al apagar la asistencia, avisos y auditoria de mods. El reparador aplica correcciones de entrada de direccion reconocidas con BeamNG cerrado y conserva el ZIP original en revision-mods\\originales."
 }
