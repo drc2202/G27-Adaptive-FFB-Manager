@@ -1,7 +1,7 @@
 {
-  "version": "4.2.9",
+  "version": "4.3.0",
   "protocol": 4,
-  "package": "packages/4.2.9.zip.b64",
-  "sha256": "d1431fc17a3cd26bf1a4b00fe8e40d2bf664b3fd250b773c28bebcb064f48808",
-  "notes": "G27 4.2.9. La fuerza en parado tiene ajustes separados para direccion manual, hidraulica y electrica. Se inicializan con el valor anterior y se guardan por separado. Corrige el reconocimiento de controladores declarados por nombre, revisa los activos y permite consultar el diagnostico en Direccion G27. Deteccion automatica de asistencia mediante JBeam, controlador activo y direccion directa sin controladores auxiliares. Las declaraciones ambiguas conservan el selector manual. Recupera el orden de RPM de verde a rojo, desde las parejas exteriores al centro. La prueba identifica las cinco parejas de LED del G27. Se mantienen FFB, perfiles y revision de mods."
+  "package": "packages/4.3.0.zip.b64",
+  "sha256": "ba7a3d557ea5a06db0a5132f9f73a02cb0479eba15484310c2b52802d22df551",
+  "notes": "G27 4.3.0. Fuerzas editables desde el HUD de BeamNG, sincronizadas con Windows. Deteccion adicional por piezas activas con nombres explicitos. La fuerza en parado tiene ajustes separados para direccion manual, hidraulica y electrica. Se inicializan con el valor anterior y se guardan por separado. Corrige el reconocimiento de controladores declarados por nombre, revisa los activos y permite consultar el diagnostico en Direccion G27. Deteccion automatica de asistencia mediante JBeam, controlador activo y direccion directa sin controladores auxiliares. Las declaraciones ambiguas conservan el selector manual. Recupera el orden de RPM de verde a rojo, desde las parejas exteriores al centro. La prueba identifica las cinco parejas de LED del G27. Se mantienen FFB, perfiles y revision de mods."
 }
