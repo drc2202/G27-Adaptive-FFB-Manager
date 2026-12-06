@@ -1,7 +1,7 @@
 {
-  "version": "4.4.3",
+  "version": "4.4.4",
   "protocol": 4,
-  "package": "packages/4.4.3.zip.b64",
-  "sha256": "99f82222241ab2a986be6238380fce86b803bb6616e20d684ca8dba34380e9e4",
-  "notes": "G27 4.4.3. Corrige el inicio del analizador para conservar la ruta del programa y vuelve a revisar los ZIP cuyo analisis fallo en la version anterior. Aviso breve en BeamNG al terminar una tanda de optimizacion, con el numero de mods preparados y pendiente de cerrar el juego. Rendimiento en juego medido por vehiculo y comparado en condiciones parecidas. Detecta pantallas HTML y aplica la correccion conocida del Audi RS6 cuando coinciden sus controladores. Abre Optimizacion de mods desde el icono del volante. Analiza ZIP, prepara cambios compatibles y aplicalos con BeamNG cerrado. La vigilancia automatica y el reemplazo sin copia son opcionales. Traduce textos de trafico reconocidos. El ahorro de datos DDS no es una medicion de FPS."
+  "package": "packages/4.4.4.zip.b64",
+  "sha256": "42857daedbe85174489e540961ec4862867b09a9ecc2b9618c689411798f1797",
+  "notes": "G27 4.4.4. Opcion Zonas ocultas a 512 px. Reduce texturas DDS dedicadas a forros o cubiertas poco visibles cuando sus materiales coinciden y no se comparten con otras piezas. Corrige el inicio del analizador para conservar la ruta del programa y vuelve a revisar los ZIP cuyo analisis fallo en la version anterior. Aviso breve en BeamNG al terminar una tanda de optimizacion, con el numero de mods preparados y pendiente de cerrar el juego. Rendimiento en juego medido por vehiculo y comparado en condiciones parecidas. Detecta pantallas HTML y aplica la correccion conocida del Audi RS6 cuando coinciden sus controladores. Abre Optimizacion de mods desde el icono del volante. Analiza ZIP, prepara cambios compatibles y aplicalos con BeamNG cerrado. La vigilancia automatica y el reemplazo sin copia son opcionales. Traduce textos de trafico reconocidos. El ahorro de datos DDS no es una medicion de FPS."
 }
