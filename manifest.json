@@ -1,7 +1,7 @@
 {
-  "version": "4.5.4",
+  "version": "4.5.5",
   "protocol": 4,
-  "package": "packages/4.5.4.zip.b64",
-  "sha256": "8b15e01d70c5b08967afe981e683eada5f455c882be179461b2658605e22fe55",
-  "notes": "FFB, LED, optimizador y miniaturas de llantas en la misma actualizacion. El gestor prepara las vistas del Wheelpack instalado con BeamNG cerrado. Pasa el raton por una llanta en el desplegable de Ctrl+W."
+  "package": "packages/4.5.5.zip.b64",
+  "sha256": "dce19fc1b8eaaa081e9d77beebdce5f9e678928a7a906f16442eb1fb07952530",
+  "notes": "Selector de llantas con botones de eje y pulgadas, montaje delante, detras o en ambos ejes y peticion de miniaturas bajo demanda. Preparacion del Wheelpack instalado en segundo plano."
 }
