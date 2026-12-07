@@ -1,7 +1,7 @@
 {
-  "version": "4.5.7",
+  "version": "4.5.8",
   "protocol": 4,
-  "package": "packages/4.5.7.zip.b64",
-  "sha256": "1067ff041dbc1039094ddfc2c200b94706c3cd5e9eb66d83905370cc7f012458",
-  "notes": "Selector de llantas y neum\u00e1ticos por eje. Aprovecha las 44 miniaturas locales del Audi B9 y busca im\u00e1genes de llantas de otros mods por su identificador."
+  "package": "packages/4.5.8.zip.b64",
+  "sha256": "4c9361d24cf027e42ea81db5454146411ecf015d6777d846fdf57cfb8da72d86",
+  "notes": "Panel lateral compacto de llantas y neum\u00e1ticos. La c\u00e1mara encuadra el eje elegido y recupera la vista anterior al cerrar."
 }
