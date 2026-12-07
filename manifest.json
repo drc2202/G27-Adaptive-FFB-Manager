@@ -1,7 +1,7 @@
 {
-  "version": "4.5.8",
+  "version": "4.5.9",
   "protocol": 4,
-  "package": "packages/4.5.8.zip.b64",
-  "sha256": "4c9361d24cf027e42ea81db5454146411ecf015d6777d846fdf57cfb8da72d86",
-  "notes": "Panel lateral compacto de llantas y neum\u00e1ticos. La c\u00e1mara encuadra el eje elegido y recupera la vista anterior al cerrar."
+  "package": "packages/4.5.9.zip.b64",
+  "sha256": "31dd5288dfb1b6573232b7621ae424bcb7c2b5bc2fb7dd1dccc3273f4f99e499",
+  "notes": "Aislamiento de cabina predeterminado al 25 %. Respeta los ajustes guardados por veh\u00edculo."
 }
