@@ -1,7 +1,7 @@
 {
-  "version": "4.5.5",
+  "version": "4.5.7",
   "protocol": 4,
-  "package": "packages/4.5.5.zip.b64",
-  "sha256": "dce19fc1b8eaaa081e9d77beebdce5f9e678928a7a906f16442eb1fb07952530",
-  "notes": "Selector de llantas con botones de eje y pulgadas, montaje delante, detras o en ambos ejes y peticion de miniaturas bajo demanda. Preparacion del Wheelpack instalado en segundo plano."
+  "package": "packages/4.5.7.zip.b64",
+  "sha256": "1067ff041dbc1039094ddfc2c200b94706c3cd5e9eb66d83905370cc7f012458",
+  "notes": "Selector de llantas y neum\u00e1ticos por eje. Aprovecha las 44 miniaturas locales del Audi B9 y busca im\u00e1genes de llantas de otros mods por su identificador."
 }
