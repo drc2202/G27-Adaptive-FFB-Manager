@@ -1,7 +1,7 @@
 {
-  "version": "4.5.9",
+  "version": "4.5.10",
   "protocol": 4,
-  "package": "packages/4.5.9.zip.b64",
-  "sha256": "31dd5288dfb1b6573232b7621ae424bcb7c2b5bc2fb7dd1dccc3273f4f99e499",
-  "notes": "Aislamiento de cabina predeterminado al 25 %. Respeta los ajustes guardados por veh\u00edculo."
+  "package": "packages/4.5.10.zip.b64",
+  "sha256": "4b2ad2f93570478c402d7ae11b17d62bfafbe9e1b5e0292798562b101b4a401a",
+  "notes": "Cat\u00e1logo original de neum\u00e1ticos en el selector G27. Disponible tambi\u00e9n con coches de mods. Montaje seg\u00fan compatibilidad de cada eje."
 }
