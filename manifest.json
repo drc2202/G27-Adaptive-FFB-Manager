@@ -1,7 +1,7 @@
 {
-  "version": "4.5.12",
+  "version": "4.5.13",
   "protocol": 4,
-  "package": "packages/4.5.12.zip.b64",
-  "sha256": "64fcce8370d6e7ce4df39d162fa3ef25341ff2b9efc4b07d2008748d84211ced",
-  "notes": "El panel distingue coche detectado sin FFB de un problema de conexi\u00f3n con el gestor."
+  "package": "packages/4.5.13.zip.b64",
+  "sha256": "563b5a52c7846d6bf649aebd4d0ee57d89402ebc5f87298571bfb9f16527967e",
+  "notes": "Reconexi\u00f3n expl\u00edcita del m\u00f3dulo de volante al coche activo y diagn\u00f3stico de carga del panel."
 }
