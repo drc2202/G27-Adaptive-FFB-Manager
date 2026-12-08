@@ -1,7 +1,7 @@
 {
-  "version": "4.5.13",
+  "version": "4.5.14",
   "protocol": 4,
-  "package": "packages/4.5.13.zip.b64",
-  "sha256": "563b5a52c7846d6bf649aebd4d0ee57d89402ebc5f87298571bfb9f16527967e",
-  "notes": "Reconexi\u00f3n expl\u00edcita del m\u00f3dulo de volante al coche activo y diagn\u00f3stico de carga del panel."
+  "package": "packages/4.5.14.zip.b64",
+  "sha256": "4b2ad2f93570478c402d7ae11b17d62bfafbe9e1b5e0292798562b101b4a401a",
+  "notes": "Restaura la base 4.5.10 y la carga automática del módulo FFB compatible con el actualizador instalado."
 }
