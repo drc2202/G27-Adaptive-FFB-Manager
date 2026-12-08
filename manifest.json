@@ -1,7 +1,7 @@
 {
-  "version": "4.5.10",
+  "version": "4.5.11",
   "protocol": 4,
-  "package": "packages/4.5.10.zip.b64",
-  "sha256": "4b2ad2f93570478c402d7ae11b17d62bfafbe9e1b5e0292798562b101b4a401a",
-  "notes": "Cat\u00e1logo original de neum\u00e1ticos en el selector G27. Disponible tambi\u00e9n con coches de mods. Montaje seg\u00fan compatibilidad de cada eje."
+  "package": "packages/4.5.11.zip.b64",
+  "sha256": "f0f761e8ba2337bd44bf6a9cc3f9640174498b6e67b029e20bfe67874cc713fd",
+  "notes": "Aprendizaje por modo de conducci\u00f3n, correcci\u00f3n de saturaci\u00f3n sostenida y respuesta suave del volante a adoquines, tierra y grava."
 }
